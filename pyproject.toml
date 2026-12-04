@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-atlas"
+version = "0.1.0"
+description = "Atlas de un agente: memoria en grafo + ingeniería inversa de Android, para que un agente entienda un proyecto sin leerlo todo y pueda desarmar APKs."
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [{name = "carlosculeroue01-a11y"}]
+
+[project.scripts]
+atlas = "atlas.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["atlas*"]

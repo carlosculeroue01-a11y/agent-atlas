@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.atlas/
+*.db
+dist/
+build/
+*.egg-info/
+.venv/
+venv/
+*.atlas-report.md
+atlas-map.md
